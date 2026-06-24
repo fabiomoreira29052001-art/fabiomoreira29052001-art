@@ -1,4 +1,4 @@
-## ola 👋
+## Ola 👋
 Eu sou Fábio Moreira, sou um programador Front-end, atualmente estou aprendedo e criando projetos com HTML | CSS | e começando o apredizado
 de JavaScrips e react 🖥️​
 <br>
