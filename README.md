@@ -9,6 +9,6 @@ de JavaScrips e react 🖥️​
 <img src="https://img.shields.io/badge/react%20os-0088CC?style=for-the-badge&logo=reactos&logoColor=white" alt="logo-react" />
 
 
-![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=fabiomoreira07_icons=true&theme=radical)
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=fabiomoreira07&show_icons=true&theme=radical)
 <br>
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FabioMoreira07)](https://github.com/anuraghazra/github-readme-stats)
