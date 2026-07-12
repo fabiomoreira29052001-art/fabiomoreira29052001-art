@@ -11,4 +11,4 @@ de JavaScrips e react 🖥️​
 
 ![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=fabiomoreira07&show_icons=true&theme=merko)
 <br>
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=fabiomoreira07)](https://github.com/stats-organization/github-stats-extended)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=fabiomoreira07&layout=compact)
